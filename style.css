@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Courier New", Courier, monospace;
+}
+
+body {
+  text-align: center;
+  background-color: grey;
+}
+
+#T {
+  font-family: 50px;
+  margin-top: 15%;
+}
+
+#M {
+  font-family: 20px;
+}
+
+button {
+  border-radius: 15px;
+  padding: 5px;
+  border: 2px solid black;
+  margin-top: 5px;
+}
+
+div {
+  background-color: white;
+  margin-top: 7.5%;
+  margin-left: 25%;
+  margin-right: 25%;
+  border-radius: 15px;
+  padding: 5px;
+  border: 2px solid black;
+  transition: all 0.4s ease;
+}
+
+/* Modos */
+
+.Claro {
+  background-color: white;
+  color: black; /*Texto*/
+}
+
+.Escuro {
+  background-color: #000000;
+  color: #ffffff; /*Texto*/
+}
